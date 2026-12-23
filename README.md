@@ -5,3 +5,4 @@ Code from the DECILLIONWAYS coding videos. Each folder is one video.
 | Video | Language | Code |
 |---|---|---|
 | Send an email with code | Python | [send-email](send-email/) |
+| Build a web server from scratch | JavaScript (Node.js) | [web-server](web-server/) |
