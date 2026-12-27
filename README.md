@@ -9,3 +9,4 @@ Code from the DECILLIONWAYS coding videos. Each folder is one video.
 | Generate UUIDs in Node.js | JavaScript (Node.js) | [generate-uuid](generate-uuid/) |
 | Build a cron job in Node.js | JavaScript (Node.js) | [cron-job](cron-job/) |
 | Prevent memory leaks in Node.js | JavaScript (Node.js) | [prevent-memory-leaks](prevent-memory-leaks/) |
+| Build a photo enhancer in Python | Python | [photo-enhancer](photo-enhancer/) |
