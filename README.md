@@ -10,3 +10,4 @@ Code from the DECILLIONWAYS coding videos. Each folder is one video.
 | Build a cron job in Node.js | JavaScript (Node.js) | [cron-job](cron-job/) |
 | Prevent memory leaks in Node.js | JavaScript (Node.js) | [prevent-memory-leaks](prevent-memory-leaks/) |
 | Build a photo enhancer in Python | Python | [photo-enhancer](photo-enhancer/) |
+| Build a centralized logging system in Python | Python | [centralized-logging](centralized-logging/) |
