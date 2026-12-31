@@ -11,3 +11,4 @@ Code from the DECILLIONWAYS coding videos. Each folder is one video.
 | Prevent memory leaks in Node.js | JavaScript (Node.js) | [prevent-memory-leaks](prevent-memory-leaks/) |
 | Build a photo enhancer in Python | Python | [photo-enhancer](photo-enhancer/) |
 | Build a centralized logging system in Python | Python | [centralized-logging](centralized-logging/) |
+| Build a JWT login token in Node.js | JavaScript (Node.js) | [jwt-login-token](jwt-login-token/) |
