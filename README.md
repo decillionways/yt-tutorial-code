@@ -12,3 +12,4 @@ Code from the DECILLIONWAYS coding videos. Each folder is one video.
 | Build a photo enhancer in Python | Python | [photo-enhancer](photo-enhancer/) |
 | Build a centralized logging system in Python | Python | [centralized-logging](centralized-logging/) |
 | Build a JWT login token in Node.js | JavaScript (Node.js) | [jwt-login-token](jwt-login-token/) |
+| Lock a website with 6 security headers in Node.js | JavaScript (Node.js) | [http-security-headers](http-security-headers/) |
